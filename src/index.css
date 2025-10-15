@@ -1,0 +1,99 @@
+/* === Global Reset === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b, #000000);
+  color: #f1f5f9;
+}
+
+/* === Layout utama === */
+.profile-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+/* === Card Profil === */
+.profile-card {
+  background: #1e293b;
+  border: 1px solid #334155;
+  border-radius: 20px;
+  padding: 2.5rem;
+  text-align: center;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.9);
+}
+
+/* === Gambar Profil === */
+.profile-image {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 4px solid #38bdf8;
+  margin-bottom: 1.2rem;
+  transition: border-color 0.3s ease;
+}
+
+.profile-card:hover .profile-image {
+  border-color: #7dd3fc;
+}
+
+/* === Teks Profil === */
+.profile-name {
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+  color: #38bdf8;
+}
+
+.profile-email {
+  color: #94a3b8;
+  font-size: 0.95rem;
+  margin-bottom: 0.8rem;
+}
+
+.profile-location {
+  color: #a5f3fc;
+  font-size: 1rem;
+  margin-bottom: 1.2rem;
+}
+
+.profile-extra p {
+  margin: 0.4rem 0;
+  font-size: 1rem;
+}
+
+/* === Tombol === */
+.refresh-btn {
+  margin-top: 1.5rem;
+  padding: 0.8rem 1.6rem;
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.footer {
+  margin-top: 1.8rem;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
